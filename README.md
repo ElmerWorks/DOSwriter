@@ -12,11 +12,18 @@
 
 ## **Download Android DOSwriter installation APK :**
 
-**DOSwriter is currently distributed as a free APK while the project is under active development.**
+**DOSwriter is distributed as a free Android APK which requires sideloading installation**
+<br>
+<br>
 
 [**Download the latest DOSwriter APK**](https://github.com/ElmerWorks/DOSwriter/releases/download/Update12NOV26/DWTEv0.9-NOV1226.apk)
 <br>
 <br>
+
+[**DOSwriter Android APK Sideload Installation Guide**](https://github.com/ElmerWorks/DOSwriter/blob/main/docs/DOSwriter-Installation-Guide.md)
+<br>
+<br>
+
 [**DOSwriter Source Code**](https://github.com/ElmerWorks/DOSwriter-Code)
 
 ## **DOSwriter Screenshots**
