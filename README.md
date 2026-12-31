@@ -16,7 +16,8 @@
 <br>
 <br>
 
-[**Download the latest DOSwriter APK**](https://github.com/ElmerWorks/DOSwriter/releases/download/Update12NOV26/DWTEv0.9-NOV1226.apk)
+[**Download the latest DOSwriter APK**](https://github.com/ElmerWorks/DOSwriter/releases/download/Update31DEC26/DWTEv0.9-DEC3126.apk)
+
 <br>
 <br>
 
