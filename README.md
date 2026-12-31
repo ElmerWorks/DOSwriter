@@ -413,18 +413,20 @@ Split-Screen Mode allows you to view and edit two buffers simultaneously. This i
 
 ### 8. Using Images and Reference Materials
 
-Research, photographs, illustrations, diagrams, and other visual references can be part of the writing process. DOSwriter includes an integrated Image Viewer that can display images full-screen, move through a linked folder, zoom and pan, and run slideshows. Images can also be loaded directly into buffers.
+Research, photographs, illustrations, diagrams, and other visual references can be part of the writing process. DOSwriter includes an integrated Image Viewer that can display images full-screen, move through a linked folder, zoom and pan, and run slideshows. Images can be cropped and rotated, and images can also be pasted directly into empty buffers.
 
 Markdown images can participate in the same workflow, and DOSwriter can use Markdown presentation mode to turn content into a sequence of rendered slides.
 
-PDF documents can be navigated directly from the keyboard, with page navigation, and zoom. Favorites (bookmarks) can be added to the PDF view and exported to a text file.
-
-Reference material can remain part of the Workspace instead of becoming another application to manage. When linked in the Outline Manager they become part of an organized project structure.
+PDF documents can be navigated directly from the keyboard, with page navigation, and zoom. Favorites (bookmarks) can be added to the PDF view and exported to a text file for auto-reload with the PDF. The bookmarks can be jumped to in sequence via the SPACE key. Image data can be captured from a PDF and pasted into a buffer for editing and saving as an image file.
 
 [Back to Core Concept Details](#core-concept-details)
 
 ### 9. Managing Writing Projects
-The Outline Manager acts as a hierarchical project hub, enabling you to organize cmanuscripts into custom containers, chapters, and nested folders. By linking individual external files into a cohesive project tree, it facilitates a high-level view of the document structure while providing instant, keyboard-driven navigation between sections. Complementing this, File Preview allows for rapid content verification during the selection process, ensuring the correct draft or research note is identified before loading, thus maintaining a continuous and focused creative state.
+The DOSwriter File Manager links to a local (on your device) root working folder with a graphical file browser for organizing your files. The desktop file sync utility is also integrated with the File Manager. This provides a simple way to organize your writing.
+
+Image data can be stored in another root folder to reduce your text working folder disk space.
+
+DOSwriter also features multiple Workspaces for organizing projects. The default Workspace has 8 file buffers plus a Scratchpad buffer. New Workspaces can be created with the 8+1 buffer layout. These can be reloaded with the file, buffer, and editing configurations saved between sessions.
 
 [Back to Core Concept Details](#core-concept-details)
 
@@ -492,21 +494,13 @@ If you accidentally clear a buffer or delete a large block of text:
 [Back to Core Concept Details](#core-concept-details)
 
 
-
-
-
 # Documentation
-- [Function & Keyboard Map](./docs/DOSwriter-Function-Keyboard-Map.md)
-- [Menus & Settings](./docs/DOSwriter-Menus-Settings.md)
-- [DOSwriter File Manager](./docs/DOSwriter-File-Manager.md)
-- [DOSwriter Buffer&File Autosave](./docs/DOSwriter-Buffer-File-Operations.md)
-- [Fonts](./docs/DOSwriter-Fonts.md)
-- [Image, Markdown, & PDF](./docs/DOSwriter-ImageMdPDF-Commands.md)
-- [Text Tools](./docs/DOSwriter-Text-Tools.md)
-- [Text Macros](./docs/DOSwriter-Text-Macros.md)
+
+Help for any function is available through the Context Menu.
+
+- [Keyboard Shortcuts](./docs/Keyboard-Shortcuts.md)
 - [Remote Desktop Sync](./docs/DOSwriter-Remote-Sync.md)
 - [Virtual Keyboard](./docs/DOSwriter-Virtual-Keyboard )
-- [Vietnamese TELEX](./docs/Vietnamese_TELEX_Test_Guide.md)
 
 ---
 
