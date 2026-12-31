@@ -235,6 +235,13 @@ The Help system provides a tutorial, hotkey popups, and details on all app funct
 
 <br>
 
+<p align="center">
+  <img src="images/context-menus.png" alt="Context-Menus">
+  <br>
+  <b>Screenshots showing Context Menu and submenus
+</p>
+
+
 [![Fonts Demo](https://img.youtube.com/vi/qcl8oykMreY/hqdefault.jpg)](https://youtu.be/5mE69HamK3I)
 
 <p align="left">
