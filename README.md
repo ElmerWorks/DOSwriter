@@ -110,13 +110,14 @@ If this discussion interests you, I describe the DOSwriter design inspiration an
 # Getting Started
 1. **Installation**: Deploy the APK to your Android device (Min SDK 23).
 2. **Permissions**: Grant storage permissions to enable file opening and saving.
-3. **Linking Folders**: Go to `ALT-S (SETTINGS) > File Manager` to link your primary writing folder.
+3. **Link Working Folder**: Go to `ALT-S (SETTINGS) > File Manager` to link your primary writing folder.
 4. **Use DOSwriter hotkeys**: DOSwriter has a keyboard focus. Press `ALT-H` anytime for the help system
 5. **Open a Context Menu** : Easy access to all functions. RIGHT-Mouseclick, CTRL+SPACE, CTRL+\, or F12 (some keyboards/Androids interpret these differently)
 
 ### Installation Guides
 - [Boox Installation](./docs/DOSwriter-Boox7-Install-Guide.pdf)
 - [Motorola Moto G Power Installation](./docs/Moto-G-Power-Install-Notes.md)
+- [ElmerSync Windows File Utility Installation](./docs/elmer-syncd-Windows-README.md)
 
 [Back to Contents](#contents)
 
@@ -499,7 +500,7 @@ If you accidentally clear a buffer or delete a large block of text:
 Help for any function is available through the Context Menu.
 
 - [Keyboard Shortcuts](./docs/Keyboard-Shortcuts.md)
-- [Remote Desktop Sync](./docs/DOSwriter-Remote-Sync.md)
+- [Remote Desktop Sync](./docs/elmer-syncd-Windows-README.md)
 - [Virtual Keyboard](./docs/DOSwriter-Virtual-Keyboard )
 
 ---
