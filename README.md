@@ -6,7 +6,7 @@
 
 **DOSwriter has good screen control for emulating e-ink displays on backlit devices and has easy ergonomic color settings. It also works on B&W and color Android e-ink displays such as the Boox and the BigMe. Color themes can be set for Day/Night modes. Font size and screen brightness can be adjusted by simple keyboard controls.**
 
-**Other useful features are bookmarks, text collapse, file visualization tools, Markdown editing, an outline manager for project organization, a remote PC file sync tool, Vietnamese TELEX mode, and a virtual keyboard optimized for DOSwriter editing on the go.**
+**Other useful features are bookmarks, highlighting, text collapse, file visualization tools, Markdown editing, PDF annotation, Image editing, a remote PC file sync tool, and a virtual keyboard optimized for DOSwriter editing on the go.**
 
 **Use DOSwriter to capture and organize your thoughts on your Android device for later computer formatting with publishing software.**
 
@@ -78,7 +78,9 @@ I think many editor developers wind up on the same path. They try out editors an
 
 DOSwriter is a capture of my writing mental model. I wrote professionally for many years so have some background for attempting such an audacious project. Before writing your own editor (and that is very possible with AI tools now), give DOSwriter a whirl and see how it works or doesn't work for you.
 
-But if you are a fool and insist on developing your own tools, text processing and human interfacing is a fascinating topic of study and you will be richly rewarded for the effort. Nobody will care about your app though. In fact you may get pelted with dung and chased off of internet forums for mentioning it.
+An important lesson I learned about the user interface is that while I was trying to achieve minimalism by making the editing functions keyboard driven, there are only a small number of commands a user is willing to learn. The number of hotkey combinations quickly became unmanageable even for the app author. I added a menuing system that accessed all the settings and functions but it seemed static and lifeless. It was after integrating a trackball that I got the idea for a Context Menu activated by a right-mouse click. This led to a more natural grouping of functions so that only a few hotkey commands for adjusting viewing parameters (font size, colors, etc.) are needed. The Context Menu can be activated by a couple hotkey combinations also.
+
+DOSwriter is free but if you are a fool and insist on developing your own tools, text processing and human interfacing is a fascinating topic of study and you will be richly rewarded for the effort. Nobody will care about your app though. In fact you may get pelted with dung and chased off of internet forums for mentioning it.
 
 If this discussion interests you, I describe the DOSwriter design inspiration and use case on the [DOSwriter website.](https://doswriter.com/usecase/DOSwriterUseCase "DOSwriter Design Inspiration")
 
@@ -92,16 +94,15 @@ If this discussion interests you, I describe the DOSwriter design inspiration an
 - **Instant Workspace Viewing**   Use `Esc` to view a visual layout of all buffers with persistent thumbnails.
 - **Scratchpad**: A dedicated 9th buffer for quick notes with auto-flushing to a permanent log file.
 - **Visual Aesthetics**: Hotkey adjustable ergonomic color themes, fonts, margins, screen brightness.
+- **Context Menus**: Easy access to editing and app functions based on loaded filetype (text, Markdown, PDF, or Image)
 - **Splitscreen Mode**: Splitscreen view and editing of multiple buffers or images.
-- **Text Processing**: Macros, Bookmarks, and Text Collapse
+- **Text Processing**: Bookmarks, Highlighting, Bold, Line Numbers, Text Collapse, Macros
 - **Writing Visualization**: Tools for working with large text files on small devices.
 - **Typewriter Mode**: Typewriter editing and scrolling with demo mode.
 - **File Manager**: Keyboard-centric File Browser and file operations centered on your working folders.
-- **Outline Manager**: Link work files in project trees with preview selection.
 - **Markdown & PDF Support**: Full Markdown rendering (including tables) and PDF compilation.
 - **Desktop Sync**: Real-time synchronization with a desktop host via network socket for seamless "mobile-to-PC" workflows.
 - **E-Ink Optimized**: High-contrast UI elements, custom `[+]` Fold and `[BK]` Bookmark icons, and integrated hardware drivers for Onyx/Boox and Supernote.
-- **Scripting Engine**: Automate repetitive tasks or create custom presentation modes with a built-in command script language.
 
 [Back to Contents](#contents)
 
@@ -109,7 +110,7 @@ If this discussion interests you, I describe the DOSwriter design inspiration an
 1. **Installation**: Deploy the APK to your Android device (Min SDK 23).
 2. **Permissions**: Grant storage permissions to enable file opening and saving.
 3. **Linking Folders**: Go to `ALT-S (SETTINGS) > File Manager` to link your primary writing folder.
-4. **Learn the Keys**: DOSwriter is built for hardware keyboards but includes a powerful virtual layout. Press `ALT-H` anytime for the help system.
+4. **Use DOSwriter**: DOSwriter is built for hardware keyboards but includes a powerful virtual layout. Press `ALT-H` anytime for the help system or to open a Context Menu : RIGHT-Mouseclick, CTRL+SPACE, CTRL+\, or F12 (some keyboards/Androids interpret these differently)
 
 ### Installation Guides
 - [Boox Installation](./docs/DOSwriter-Boox7-Install-Guide.pdf)
@@ -122,6 +123,7 @@ If this discussion interests you, I describe the DOSwriter design inspiration an
 ### App Integration & Workflow
 - **Direct Entry**: Launches immediately into a keyboard-focused file editor. No splash screen delays (Help popups can be turned off in Settings).
 - **Hotkeys**: Standardized shortcuts for all operations. Use `CTRL-ALT-X` to exit or `ALT-X` to quickly minimize the app.
+- **Context Menus** : Access all app functions. Use RIGHT-Mouseclick, CTRL+SPACE, CTRL+\, or F12 (some keyboards/Androids interpret these differently)
 - **Sharing**: Integrated Android sharing system allows you to send buffer content to other apps instantly.
 
 ### The Multi-Buffer Paradigm
@@ -142,6 +144,7 @@ If this discussion interests you, I describe the DOSwriter design inspiration an
 ### Multiple Workspaces
 - **Default Mode**: Your primary environment for creative writing.
 - **To-Do Mode**: Switch to a dedicated 8-buffer workspace via `ALT-W` designed for task tracking and project management.
+- **Add Workspace** : Add up to 8 independent, persistent Workspaces to organize different projects.
 
 ### Viewport & Typography Control
 - **Precision Font Control**: Adjust font size with `CTRL-` and `CTRL+`, and line height with `CTRL-L`
@@ -182,13 +185,10 @@ If this discussion interests you, I describe the DOSwriter design inspiration an
 ### Virtual Keyboard
 - **Custom Layouts**: Optimized Alpha, Punctuation, and Numeric layers.
 - **CTRL Lock**: A virtual "Sticky Key" (`⎈L`) that allows you to perform complex chords and navigation with single taps.
-- **Telex Support**: Integrated Vietnamese TELEX input mode.
 
 ### Power Tools
-- **Outline Manager**: Organize large projects (`CTRL-ALT-O`). Link multiple local or remote files into folder hierarchies with preview.
 - **Macros**: Use `CTRL-ALT-M` for the macro console or `CTRL-ALT->>` to define quick snippets.
 - **Text Collapse**: Collapse paragraphs with `CTRL-J` to focus on specific sections. Features a high-contrast `[+]` marker with text preview.
-- **Scripting Engine**: Automate repetitive tasks or create custom presentation modes with a built-in command script language.
 
 [Back to Contents](#contents)
 
