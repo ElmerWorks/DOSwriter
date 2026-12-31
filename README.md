@@ -110,7 +110,8 @@ If this discussion interests you, I describe the DOSwriter design inspiration an
 1. **Installation**: Deploy the APK to your Android device (Min SDK 23).
 2. **Permissions**: Grant storage permissions to enable file opening and saving.
 3. **Linking Folders**: Go to `ALT-S (SETTINGS) > File Manager` to link your primary writing folder.
-4. **Use DOSwriter**: DOSwriter is built for hardware keyboards but includes a powerful virtual layout. Press `ALT-H` anytime for the help system or to open a Context Menu : RIGHT-Mouseclick, CTRL+SPACE, CTRL+\, or F12 (some keyboards/Androids interpret these differently)
+4. **Use DOSwriter hotkeys**: DOSwriter has a keyboard focus. Press `ALT-H` anytime for the help system
+5. **Open a Context Menu** : Easy access to all functions. RIGHT-Mouseclick, CTRL+SPACE, CTRL+\, or F12 (some keyboards/Androids interpret these differently)
 
 ### Installation Guides
 - [Boox Installation](./docs/DOSwriter-Boox7-Install-Guide.pdf)
@@ -197,7 +198,7 @@ DOSwriter is built around simple ideas : A small screen shouldn't force you to t
 
 The editor is designed around the way writers actually work: capture text, move between sections, organize a growing manuscript, review the larger structure, work with reference materials, and eventually produce something you can share or print.
 
-Rather than adding conventional desktop-style controls to a small Android screen, DOSwriter uses a keyboard-first workflow built around Text Buffers, Workspaces, and Navigation/Document Visualization Tools.
+DOSwriter uses a keyboard-first workflow built around Text Buffers, Workspaces, and Navigation/Document Visualization Tools. A small set of hotkeys are worth learning to adjust the viewing parameters instantly. Most common functions mirror Windows/Linux conventions. All functions such as highlighting and text collapse can be applied easily via the Context Menu.
 
 - [1. Visual Aesthetics and Ergonomic Writing Setup](#1-visual-aesthetics-and-ergonomic-writing-setup)
 - [2. Buffers and The Working Text View](#2-buffers-and-the-working-text-view)
@@ -220,13 +221,18 @@ Rather than adding conventional desktop-style controls to a small Android screen
 
 ### 1. Visual Aesthetics and Ergonomic Writing Setup
 
-DOSwriter creates a focused writing environment blending retro aesthetics with modern ergonomic controls. The typographic system replaces traditional point sizes with "Characters Per Line" (CPL) presets, using hardware profiling to ensure consistent text density across phones, tablets, and e-ink displays. 
-
-This setup is housed within a high-contrast, theme-aware viewport where users can fine-tune side margins and vertical offsets to create a perfectly balanced writing stage. An ergonomic feature is the Typewriter Mode, which pairs a customizable block cursor with vertical anchoring and visual guide lines to keep the active line centered, significantly reducing eye strain and neck fatigue during long sessions.
-
-DOSwriter provides instant typographic control through dedicated hardware hotkeys, allowing writers to increase or decrease font size on the fly without breaking their creative flow. The engine supports a wide array of high-quality internal and external Unicode TrueType/OpenType fonts, ensuring crisp legibility and complete character support across multiple languages. Whether using a distraction-free Monospace or a sophisticated Serif, the app intelligently maintains layout consistency across all your devices.
+DOSwriter creates a focused writing environment blending retro aesthetics with modern ergonomic controls. It features a high-contrast, theme-aware viewport where users can fine-tune font size, color themes, side margins, and vertical offsets to create a perfectly balanced writing stage. 
 
 Designed for use in any environment, DOSwriter features a robust theme engine optimized for ambient lighting comfort. Users can transition between high-contrast light modes for outdoor use and muted, eye-strain-reducing dark modes for late-night sessions. For E-Ink users, specialized monochrome themes eliminate ghosting and maximize battery life, while integrated Day/Night scheduling automatically shifts the workspace colors based on the local time.
+
+Typewriter Mode pairs a customizable block cursor with vertical anchoring and visual guide lines to keep the active line centered, significantly reducing eye strain and neck fatigue during long sessions.
+
+DOSwriter provides instant typographic control through dedicated hardware hotkeys, allowing writers to increase or decrease font size on the fly without breaking their creative flow. Screen colors, bolds, bookmarks, highlights, text collapse, and large file navigation have dedicated hotkeys.
+
+Initially the DOSwriter command set was keyboard-driven but users aren't interested in learning any more than a few commands. The app has to be intuitive. To reduce the number of hotkey commands to learn, a Context Menu system provides access to all functions. The context menus are opened via RIGHT-Mouseclick, CTRL+SPACE, CTRL+\, or F12 (some keyboards/Androids interpret these differently).
+
+The Help system provides a tutorial, hotkey popups, and details on all app functions. Context-specific Help is available for options in the Context Menus.
+
 <br>
 
 [![Fonts Demo](https://img.youtube.com/vi/qcl8oykMreY/hqdefault.jpg)](https://youtu.be/5mE69HamK3I)
